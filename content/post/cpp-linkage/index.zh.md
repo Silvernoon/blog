@@ -9,6 +9,8 @@ tags = ['cpp']
 
 哪怕不用include引用，但在链接阶段都是可见的。
 
+要区分 `编译期可见性` 和 `链接期可见性`
+
 ```cpp
 // a.cpp
 int fdFromHandle(void* ptr) { return (int)(intptr_t)ptr; }
